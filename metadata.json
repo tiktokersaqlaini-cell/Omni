@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Lumina AI Video Studio",
+  "description": "A professional-grade AI-powered video creation platform. Generate high-quality videos from scripts, add AI voiceovers, edit on a precise timeline, and export in 4K. Features include text-to-video, multi-language translation, and scene intelligence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
